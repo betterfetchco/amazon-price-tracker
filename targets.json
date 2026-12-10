@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Atomic Habits (Paperback, AU)",
+    "url": "https://www.amazon.com.au/dp/1847941834",
+    "geo": "au",
+    "targetPrice": 22.0,
+    "alertOnRestock": true
+  },
+  {
+    "name": "Atomic Habits (Hardcover, US)",
+    "url": "https://www.amazon.com/dp/0735211299",
+    "geo": "us",
+    "targetPrice": 15.0,
+    "alertOnRestock": true
+  },
+  {
+    "name": "Designing Data-Intensive Applications (UK)",
+    "url": "https://www.amazon.co.uk/dp/1449373321",
+    "geo": "gb",
+    "targetPrice": 35.0,
+    "alertOnRestock": true
+  }
+]

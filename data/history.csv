@@ -1,0 +1,4 @@
+timestamp,asin,name,geo,price,price_value,currency,in_stock,availability,url
+2026-12-09T00:00:00.000Z,1847941834,"Atomic Habits (Paperback, AU)",au,$19.76,19.76,AUD,true,In Stock,https://www.amazon.com.au/dp/1847941834
+2026-12-09T00:00:00.000Z,0735211299,"Atomic Habits (Hardcover, US)",us,$13.79,13.79,USD,true,In Stock,https://www.amazon.com/dp/0735211299
+2026-12-09T00:00:00.000Z,1449373321,"Designing Data-Intensive Applications (UK)",gb,£33.99,33.99,GBP,true,In stock,https://www.amazon.co.uk/dp/1449373321
