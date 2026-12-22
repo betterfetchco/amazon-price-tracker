@@ -27,7 +27,7 @@ Requires **Node 20+** (no `npm install` needed).
 
 ```bash
 # Option A: 1-click browser login (reuses ~/.betterfetch/credentials.json)
-npx -y @betterfetch/mcp login
+npx -y github:betterfetchco/betterfetch-mcp login
 node fetch.mjs
 
 # Option B: environment variable or .env file
