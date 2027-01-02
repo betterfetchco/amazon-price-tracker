@@ -43,7 +43,9 @@ jobs:
         run: node .github/ci-evidence.mjs
       - name: Detect docs-only pull request
         id: scope
-        if: github.event_name == 'pull_request'
+        # Only for a PR into the default branch. Pointing a PR at another base starts
+        # no new run, so one stacked on unchecked code could carry it into main.
+        if: github.event_name == 'pull_request' && github.base_ref == github.event.repository.default_branch
         # Take a file out of this pattern if the repo's own checks read it.
         run: |
           changed="$(git diff --no-renames --name-only HEAD^1 HEAD)"
